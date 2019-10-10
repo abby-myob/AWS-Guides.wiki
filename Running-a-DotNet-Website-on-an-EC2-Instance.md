@@ -4,7 +4,7 @@ SSH into the ec2 instance
 Publishes the build as a centos type Linux system. (this being done where the website.csproj file is found)   
 `dotnet publish -c Release --self-contained -r centos-x64`
 
-Copy the dll file into the ec2     
+Transfer the dll file into the ec2     
 `scp -i ~/.ssh/abby-key-pair.pem ~/Development/ec2Website/ec2Website/bin/Debug/netcoreapp3.0/ec2Website.dll ec2-user@ec2-52-65-239-226.ap-southeast-2.compute.amazonaws.com:~`
 
 Recursively copies a folder (/publish/) into the ec2 instance      
