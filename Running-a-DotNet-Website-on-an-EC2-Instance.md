@@ -1,3 +1,7 @@
+add dotnet to your ec2 instance
+[dotnet install](https://dotnet.microsoft.com/learn/dotnet/hello-world-tutorial/install)
+
+
 SSH into the ec2 instance    
 `ssh -i ~/.ssh/abby-key-pair.pem ec2-user@ec2-52-65-239-226.ap-southeast-2.compute.amazonaws.com`
 
