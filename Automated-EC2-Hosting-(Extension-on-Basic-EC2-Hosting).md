@@ -1,4 +1,6 @@
-Set up a basic s3 bucket with the basic website ( need to find copy command for copying to s3 bucket )
+Set up a basic s3 bucket with the basic website
+Drag and drop the publish file into s3 upload.
+
 
 edit the permissions of the bucket
 [info](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_switch-role-ec2.html)
