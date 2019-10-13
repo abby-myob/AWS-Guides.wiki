@@ -41,6 +41,9 @@ Then set up an Auto Scaling Group (ASG). Install donet, but you can just find an
 - We need to set up policies in S3 so that it can allow Ec2 to use the s3 files
 - Then we need to set up a script in ec2 to automate the transfer of files into s3 
 
+- We also need them to talk to each other and that is where the iam role comes in 
+[iam role stuff](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_switch-role-ec2.html)
+
 find security groups in the ec2 dashboard under network and security
 
 Then SSH in and curl our website. 
