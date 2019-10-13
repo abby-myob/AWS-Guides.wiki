@@ -37,6 +37,10 @@ Set up the EC2 Launch Config
 Then set up an Auto Scaling Group (ASG). Install donet, but you can just find an AMI with dotnet. 
 [create config and asg](https://docs.aws.amazon.com/autoscaling/ec2/userguide/create-launch-config.html)
 
+- So what was happening
+- We need to set up policies in S3 so that it can allow Ec2 to use the s3 files
+- Then we need to set up a script in ec2 to automate the transfer of files into s3 
+
 find security groups in the ec2 dashboard under network and security
 
 Then SSH in and curl our website. 
