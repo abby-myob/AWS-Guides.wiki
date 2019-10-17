@@ -51,3 +51,4 @@ Look into how we could call it from outside.
 
 
 [copying files](https://docs.aws.amazon.com/cli/latest/reference/s3/cp.html)
+[running commands at launch](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/user-data.html)
