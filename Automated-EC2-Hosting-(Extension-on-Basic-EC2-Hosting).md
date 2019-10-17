@@ -53,9 +53,15 @@ Look into how we could call it from outside.
 [copying files](https://docs.aws.amazon.com/cli/latest/reference/s3/cp.html)
 [running commands at launch](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/user-data.html)
 
-```#!/bin/bash
+```
+#!/bin/bash
 aws s3 cp --recursive s3://abbys-cool-bucket/ /home/ec2-user
-/usr/bin/dotnet /home/ec2-user/publish/ec2Website.dll &```    
+/usr/bin/dotnet /home/ec2-user/publish/ec2Website.dll &
+```    
 
 
+This is how we see the logs for the output within the ec2 instance. 
 ```cat /var/log/cloud-init-output.log```
+
+We had to set up the output-input permissions, through the IAM role. To set up what goes in an out. 
+
