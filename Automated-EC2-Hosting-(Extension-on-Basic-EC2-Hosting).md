@@ -48,3 +48,6 @@ find security groups in the ec2 dashboard under network and security
 
 Then SSH in and curl our website. 
 Look into how we could call it from outside. 
+
+
+[copying files](https://docs.aws.amazon.com/cli/latest/reference/s3/cp.html)
