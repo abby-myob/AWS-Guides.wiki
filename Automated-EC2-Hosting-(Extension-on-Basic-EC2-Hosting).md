@@ -52,3 +52,7 @@ Look into how we could call it from outside.
 
 [copying files](https://docs.aws.amazon.com/cli/latest/reference/s3/cp.html)
 [running commands at launch](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/user-data.html)
+
+```#!/bin/bash
+aws s3 cp --recursive s3://abbys-cool-bucket/ /home/ec2-user
+/usr/bin/dotnet /home/ec2-user/publish/ec2Website.dll```
