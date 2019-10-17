@@ -55,7 +55,7 @@ Look into how we could call it from outside.
 
 ```#!/bin/bash
 aws s3 cp --recursive s3://abbys-cool-bucket/ /home/ec2-user
-/usr/bin/dotnet /home/ec2-user/publish/ec2Website.dll &```
+/usr/bin/dotnet /home/ec2-user/publish/ec2Website.dll &```    
 
 
 ```cat /var/log/cloud-init-output.log```
