@@ -104,25 +104,5 @@ So instead of rewriting the setup file and only being able to run the script onc
 
 
 ## Other
-get route 53 going
-creating a dns name for the machine
-2 ways of naming machine
-dns name to an ip address (link to ip)
-alias dns name points to dns name
-
-Once you've got the "DNS->Instance" script written, create a new one for "DNS->Load Balancer->Auto-scaling Group->Launch Configuration"
-
-The "Launch Configuration" takes a set of parameters that is almost the same as is used in AWS ec2 run-instances,
-but it creates a template that can be used to launch instances, rather than actually launching them straight away.
-You give the "Launch Configuration" to an "Auto-scaling Group", and it will launch the instances for you.
-
-If you tell the "Auto-scaling Group" you want 5 instances running, it will launch 5 of them. If you then tell it you want 7 running, it will launch another two.
-
-If you then tell it you only want three instances running, it will kill four of the running instances to satisfy your request.
-
-You can hook up monitoring to the instances, so if they are using more than, say, 80% CPU for more than five minutes, it will automatically increase the number of instances to satisfy the demand (perhaps your site
-"kawaii-kittens.com" just hit the front page of Reddit, and now everyone wants to see the kitten pics).
-Being able to build a system that will automatically scale up and down depending on load is a critical plank in
-building cloud architectures that can scale handle bursts in demand, but minimize costs at other times.
-
-
+Create DNS name for EC2 Instance   
+3 Ways (in AWS): Link to IP, Link to other DNS names, Alias through AWS. 
