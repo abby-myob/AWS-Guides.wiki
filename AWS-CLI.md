@@ -28,14 +28,14 @@ ssh -i ~/.ssh/abby-key-pair.pem  ec2-user@$public_dns pwd
 ```
 
 We then need to 
-* put user data into this bad boy. Add this into a file. 
+* user_data.txt
 ```
 #!/bin/bash
 aws s3 cp --recursive s3://abbys-cool-bucket/ /home/ec2-user
-/usr/bin/dotnet /home/ec2-user/publish/ec2Website.dll &
+/usr/bin/dotnet /home/ec2-user/publish/ec2Website.dll --urls http://*:5000 &
 ```
 
-
+* set up dns to instance
 
 get route 53 going
 creating a dns name for the machine
@@ -44,7 +44,12 @@ dns name to an ip address (link to ip)
 alias dns name points to dns name
 
 so the next bit will be change-resource-thingo
-put the user data in this bad boy
+
+```
+aws route53 change-resource-record-sets        \
+    --hosted-zone-id Z3BVGSTHYNIRYT            \
+    --change-batch file://route53_setup.json   
+```
 
 Once you've got the "DNS->Instance" script written, create a new one for "DNS->Load Balancer->Auto-scaling Group->Launch Configuration"
 
