@@ -6,6 +6,7 @@
 
 ### create_ec2.sh
 ```
+#!/bin/bash
 echo "creating the instance"
 instance_id=`aws ec2 run-instances                     \
     --image-id ami-0814ad1e4bdaeb148                   \
