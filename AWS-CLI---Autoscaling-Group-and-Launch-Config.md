@@ -24,3 +24,13 @@ aws autoscaling create-auto-scaling-group      \
    --tags Key=Name,Value=abby-asg-instance     \
    --availability-zone ap-southeast-2a
 ```
+
+Once you've got the "DNS->Instance" script written,    
+Create a new one for "DNS->Load Balancer->Auto-scaling Group->Launch Configuration"
+
+* The "Launch Configuration" -> creates a template that can be used to launch instances.   
+* You give the "Launch Configuration" to an "Auto-scaling Group", and it will launch the instances for you.
+
+* You can hook up monitoring to the instances, so if they are using more than, say, 80% CPU for more than five minutes, it will automatically increase the number of instances to satisfy the demand.
+* Being able to build a system that will automatically scale up and down depending on load is a critical plank in
+building cloud architectures that can scale handle bursts in demand, but minimize costs at other times.
